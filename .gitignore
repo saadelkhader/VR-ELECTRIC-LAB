@@ -1,0 +1,43 @@
+# Unity-generated folders
+Library/
+Temp/
+Obj/
+Logs/
+MemoryCaptures/
+
+# Build outputs
+Build/
+Builds/
+UserBuilds/
+*.apk
+*.aab
+*.unitypackage
+
+# IDE / editor files
+.vs/
+.vscode/
+.claude/
+*.sln
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Unity local settings
+UserSettings/
+*.log
+
+# Cache and generated data
+*.tmp
+*.temp
+*.pid
+*.bak
+*.swp
+
+CLAUDE.md
+.mcp.json

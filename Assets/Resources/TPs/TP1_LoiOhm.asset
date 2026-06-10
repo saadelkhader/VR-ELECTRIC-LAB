@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 73c2c69a896765d42ae64c18ead04ae5, type: 3}
+  m_Name: TP1_LoiOhm
+  m_EditorClassIdentifier:
+  TPName: TP1 - Loi d'Ohm
+  TPDescription: Mesurer le courant dans un circuit simple et verifier la loi d'Ohm.
+  TPThumbnail: {fileID: 0}
+  Steps:
+  - StepTitle: Placer la batterie
+    Instruction: Prends la batterie 9V et pose-la sur la table.
+    Hint: La batterie est la source de tension du circuit.
+    ExpectedComponent: 0
+    RequiresConnection: 0
+    TimeoutSeconds: 0
+  - StepTitle: Ajouter la resistance
+    Instruction: Connecte une resistance de 100 ohms a la batterie.
+    Hint: Utilise un fil pour relier une borne de la batterie a la resistance.
+    ExpectedComponent: 1
+    RequiresConnection: 1
+    TimeoutSeconds: 0
+  - StepTitle: Fermer le circuit
+    Instruction: Ferme le circuit avec un fil.
+    Hint: Le courant doit pouvoir revenir a la borne moins de la batterie.
+    ExpectedComponent: 8
+    RequiresConnection: 1
+    TimeoutSeconds: 0
+  - StepTitle: Brancher l'amperemetre
+    Instruction: Branche l'amperemetre en serie dans le circuit.
+    Hint: L'amperemetre se place en serie pour mesurer le courant.
+    ExpectedComponent: 4
+    RequiresConnection: 1
+    TimeoutSeconds: 0
+  - StepTitle: Lire le courant
+    Instruction: Lis la valeur du courant. Est-elle proche de 90 mA ?
+    Hint: I egal U divise par R donne 9 divise par 100 egal 0.09 A.
+    ExpectedComponent: 4
+    RequiresConnection: 0
+    TimeoutSeconds: 0
+  Solution: {fileID: 11400000, guid: 5f3a9c2e7b1d44869a0c9e1f2d3b4a5c, type: 2}
+  Difficulty: 0
+  MaxScorePoints: 100
+  AllowHints: 1
