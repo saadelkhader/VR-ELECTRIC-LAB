@@ -24,7 +24,7 @@ namespace VRElectricLab.Wire
         [SerializeField] private Transform endB;
 
         [Header("Branchement")]
-        [SerializeField] private float snapDistance = 0.05f;   // portée de branchement (m)
+        [SerializeField] private float snapDistance = 0.12f;   // portée de branchement (m) — tolérante
         [SerializeField] private LineRenderer line;
 
         [Header("Rendu courant")]

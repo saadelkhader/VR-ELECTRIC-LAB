@@ -77,6 +77,7 @@
     <Compile Include="Assets\Scripts\UI\LabSettings.cs" />
     <Compile Include="Assets\Scripts\Wire\RealisticWire.cs" />
     <Compile Include="Assets\Scripts\Components\Lamp.cs" />
+    <Compile Include="Assets\Scripts\Wire\CableSystemBootstrap.cs" />
     <Compile Include="Assets\Scripts\UI\HoverInfoSystem.cs" />
     <Compile Include="Assets\Scripts\UI\MeasurementHUD.cs" />
     <Compile Include="Assets\Scripts\Components\Resistor.cs" />
